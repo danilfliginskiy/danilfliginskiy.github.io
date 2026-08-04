@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catan Map</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="controls">
+        <div class="mode-selector">
+            <label class="mode-option">
+                <input type="radio" name="mode" value="2-4" checked>
+                <span>2-4 игрока</span>
+            </label>
+            <label class="mode-option">
+                <input type="radio" name="mode" value="5-6">
+                <span>5-6 игроков</span>
+            </label>
+        </div>
+        <button class="generate-btn" onclick="generateMap()">Сгенерировать карту</button>
+    </div>
+
+    <div class="map-container">
+        <div class="hex-grid" id="hexGrid">
+            <!-- Карта будет генерироваться здесь -->
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
